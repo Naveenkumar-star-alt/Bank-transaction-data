@@ -1,0 +1,44 @@
+## balance check
+
+Select the below one 
+ 1)Account Create
+ 2)Pin genarate
+ 3)Balance check
+ 4)Deposit
+ 5)Withdraw
+ 6)Transfer  : 3
+Enter account number : 9345932132
+Enter the pin : 7997
+Loading....
+The balance of your account is : ₹ 2000 /-
+PS C:\Users\Dell\Desktop\Django\Data> 
+
+## deposit amount 
+Select the below one 
+ 1)Account Create
+ 2)Pin genarate
+ 3)Balance check
+ 4)Deposit
+ 5)Withdraw
+ 6)Transfer  : 4
+Enter account number : 9345932132
+Enter the pin : 7997
+Enter Amount : 500
+Loading....
+Your balance is : ₹ 2500 /-
+PS C:\Users\Dell\Desktop\Django\Data> 
+
+## Withdraw amount 
+Select the below one 
+ 1)Account Create
+ 2)Pin genarate
+ 3)Balance check
+ 4)Deposit
+ 5)Withdraw
+ 6)Transfer  : 5
+Enter account number : 9345932132
+Enter the pin : 7997
+Enter Amount : 100
+Loading....
+Your balance is : ₹ 2400 /-
+PS C:\Users\Dell\Desktop\Django\Data> 
